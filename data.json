@@ -2330,10 +2330,15 @@
    "domain": "الصناعة والتقنية",
    "path": "فعالية",
    "type": "هاكاثون",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
-   "checked": "2026-11-26",
-   "_id": "OPP-00169"
+   "checked": "2026-11-30",
+   "_id": "OPP-00169",
+   "orgUrl": "https://aiforgood.itu.int/event/ai-for-good-sandbox-hackathon-united-arab-emirates/",
+   "url": "https://aiforgood.itu.int/event/ai-for-good-sandbox-hackathon-united-arab-emirates/",
+   "deadline": "2026-11-10",
+   "start": "2026-12-08",
+   "end": "2026-12-10"
   },
   {
    "title": "منتدى عدالة الخدمات الاجتماعية",
@@ -2850,7 +2855,7 @@
     "تميز مؤسسي"
    ],
    "window": "يُفتح باب المشاركة عادة في أكتوبر ويُغلق في مارس",
-   "checked": "2026-11-09",
+   "checked": "2026-11-30",
    "_id": "OPP-00201"
   },
   {
@@ -3231,7 +3236,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.mediaoffice.abudhabi/en/energy/organised-by-department-of-energy-abu-dhabi-inaugural-abu-dhabi-water-power-week-special-water-edition-to-take-place/",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "_id": "OPP-00223"
   },
   {
@@ -3251,7 +3256,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://mbrsg.ae/w/mbrsg-launches-executive-programme-on-ai-and-digital-transformation-for-arab-governments",
    "url": "https://emaratalyoum.com/business/local/2026-11-19-1.2104465",
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "_id": "OPP-00224"
   },
   {
