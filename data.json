@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -18,6 +18,7 @@
    "orgUrl": "https://shorturl.at/QRcve",
    "url": "https://www.instagram.com/p/DfWhcG8RekG/",
    "checked": "2026-11-16",
+   "added": "2026-11-05",
    "_id": "9uogcxh1xrfns75hxl5c"
   },
   {
@@ -184,7 +185,7 @@
    "verify": "غير مؤكد",
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "_id": "OPP-00014"
   },
   {
@@ -333,7 +334,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "url": "https://www.albayan.ae/news/uae/education/1544689",
-   "checked": "2026-11-29",
+   "checked": "2026-12-02",
    "_id": "OPP-00029"
   },
   {
@@ -1641,10 +1642,10 @@
    "start": "2027-03-27",
    "end": "2027-03-28",
    "deadline": "2026-11-30",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://summit.sea.ac.ae/event/ad5b3eb3-9e2d-4027-8b0f-cbb7538c6eab/home-arabic",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "_id": "OPP-00124"
   },
   {
@@ -2330,15 +2331,15 @@
    "domain": "الصناعة والتقنية",
    "path": "فعالية",
    "type": "هاكاثون",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "deadline": "2026-11-10",
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
-   "checked": "2026-11-30",
-   "_id": "OPP-00169",
    "orgUrl": "https://aiforgood.itu.int/event/ai-for-good-sandbox-hackathon-united-arab-emirates/",
    "url": "https://aiforgood.itu.int/event/ai-for-good-sandbox-hackathon-united-arab-emirates/",
-   "deadline": "2026-11-10",
-   "start": "2026-12-08",
-   "end": "2026-12-10"
+   "checked": "2026-11-30",
+   "_id": "OPP-00169"
   },
   {
    "title": "منتدى عدالة الخدمات الاجتماعية",
@@ -2398,6 +2399,7 @@
    ],
    "window": "التسجيل عادةً حتى نهاية يناير",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00172"
   },
   {
@@ -2421,6 +2423,7 @@
    ],
    "window": "التسجيل عادةً حتى نهاية مارس",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00173"
   },
   {
@@ -2445,6 +2448,7 @@
     "فنون"
    ],
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00174"
   },
   {
@@ -2466,6 +2470,7 @@
     "بحوث ودراسات"
    ],
    "checked": "2026-11-26",
+   "added": "2026-11-06",
    "_id": "OPP-00175"
   },
   {
@@ -2489,6 +2494,7 @@
     "تميز فردي"
    ],
    "checked": "2026-11-11",
+   "added": "2026-11-06",
    "_id": "OPP-00177"
   },
   {
@@ -2508,7 +2514,8 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
+   "added": "2026-11-06",
    "_id": "OPP-00179"
   },
   {
@@ -2529,7 +2536,8 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
+   "added": "2026-11-06",
    "_id": "OPP-00180"
   },
   {
@@ -2549,7 +2557,8 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
+   "added": "2026-11-06",
    "_id": "OPP-00181"
   },
   {
@@ -2570,7 +2579,8 @@
    "awardKind": [
     "مقالات"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
+   "added": "2026-11-06",
    "_id": "OPP-00183"
   },
   {
@@ -2597,6 +2607,7 @@
    ],
    "window": "الترشح عادةً مايو–سبتمبر",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00186"
   },
   {
@@ -2621,6 +2632,7 @@
    ],
    "window": "الاستقبال عادةً حتى 31 أكتوبر",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00187"
   },
   {
@@ -2643,6 +2655,7 @@
    ],
    "window": "يُفتح التقديم عادةً في مايو",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00188"
   },
   {
@@ -2664,6 +2677,7 @@
    "orgUrl": "https://trendsgroup.org/social-transformations-conference/?lang=ar",
    "url": "https://trendsgroup.org/ar/events/",
    "checked": "2026-11-16",
+   "added": "2026-11-06",
    "_id": "OPP-00190"
   },
   {
@@ -2687,6 +2701,7 @@
     "بحوث ودراسات"
    ],
    "checked": "2026-11-26",
+   "added": "2026-11-06",
    "_id": "OPP-00191"
   },
   {
@@ -2708,6 +2723,7 @@
    "orgUrl": "https://www.agda.ac.ae/ar/media-centre/agda-events/event-registration-intercultural-relations-exchange-between-uae-and-usa-public",
    "url": "https://www.agda.ac.ae/ar/media-centre/agda-events",
    "checked": "2026-11-18",
+   "added": "2026-11-06",
    "_id": "OPP-00192"
   },
   {
@@ -2729,6 +2745,7 @@
    "orgUrl": "https://epc.ae/ar",
    "url": "https://www.instagram.com/p/DfZGHULjNeZ/",
    "checked": "2026-11-12",
+   "added": "2026-11-06",
    "_id": "OPP-00194"
   },
   {
@@ -2749,6 +2766,7 @@
    "orgUrl": "https://ra.ac.ae/en/media/news/rabdan-security-and-defence-institute-to-host-middle-east-defence-conference-2026-in-emirate",
    "url": "https://ra.ac.ae/en/media/news/rabdan-security-and-defence-institute-to-host-middle-east-defence-conference-2026-in-emirate",
    "checked": "2026-11-21",
+   "added": "2026-11-06",
    "_id": "OPP-00195"
   },
   {
@@ -2767,6 +2785,7 @@
    "orgUrl": "https://www.dji.gov.ae/ar/default.aspx",
    "url": "https://www.albayan.ae/news/uae/1561036",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00196"
   },
   {
@@ -2788,6 +2807,7 @@
    "orgUrl": "https://mbrsg-ranepa.evsreg.com/",
    "url": "https://www.instagram.com/p/DfSM0VEiP7B/",
    "checked": "2026-11-16",
+   "added": "2026-11-06",
    "_id": "OPP-00197"
   },
   {
@@ -2811,6 +2831,7 @@
     "بحوث ودراسات"
    ],
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00199"
   },
   {
@@ -2832,6 +2853,7 @@
    "orgUrl": "https://www.instagram.com/p/DfHhtI7DLq1/",
    "url": "https://www.instagram.com/p/DfHhtI7DLq1/",
    "checked": "2026-11-06",
+   "added": "2026-11-06",
    "_id": "OPP-00200"
   },
   {
@@ -2896,6 +2918,7 @@
    "orgUrl": "https://www.dfwac.ae",
    "url": "https://www.dfwac.ae",
    "checked": "2026-11-20",
+   "added": "2026-11-11",
    "_id": "OPP-00203"
   },
   {
@@ -2917,6 +2940,7 @@
    "orgUrl": "https://www.dubaipolice.gov.ae",
    "url": "https://www.dubaipolice.gov.ae",
    "checked": "2026-11-12",
+   "added": "2026-11-11",
    "_id": "OPP-00204"
   },
   {
@@ -2937,6 +2961,7 @@
    "orgUrl": "https://www.hbmsu.ac.ae",
    "url": "https://www.hbmsu.ac.ae",
    "checked": "2026-11-12",
+   "added": "2026-11-11",
    "_id": "OPP-00205"
   },
   {
@@ -2958,6 +2983,7 @@
    "orgUrl": "https://www.uaeu.ac.ae",
    "url": "https://www.uaeu.ac.ae",
    "checked": "2026-11-17",
+   "added": "2026-11-11",
    "_id": "OPP-00206"
   },
   {
@@ -2978,6 +3004,7 @@
    "verify": "مبدئي",
    "url": "https://www.mediaoffice.abudhabi/en/community/under-the-patronage-of-theyab-bin-mohamed-bin-zayed-1st-national-edition-of-early-childhood-week-to-take-place/",
    "checked": "2026-11-12",
+   "added": "2026-11-11",
    "_id": "OPP-00207"
   },
   {
@@ -2999,6 +3026,7 @@
    "orgUrl": "https://www.hilt.ae",
    "url": "https://www.hilt.ae",
    "checked": "2026-11-16",
+   "added": "2026-11-11",
    "_id": "OPP-00208"
   },
   {
@@ -3017,6 +3045,7 @@
    "status": "مغلق",
    "verify": "مبدئي",
    "checked": "2026-11-16",
+   "added": "2026-11-11",
    "_id": "OPP-00209"
   },
   {
@@ -3132,6 +3161,7 @@
    "orgUrl": "https://www.alqasimifoundation.com/learning-development-workshops",
    "url": "https://www.alqasimifoundation.com/learning-development-workshops",
    "checked": "2026-11-26",
+   "added": "2026-11-17",
    "_id": "OPP-00215"
   },
   {
@@ -3173,6 +3203,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "checked": "2026-11-19",
+   "added": "2026-11-19",
    "_id": "OPP-00219"
   },
   {
@@ -3195,6 +3226,7 @@
    "orgUrl": "https://scienceclub.ae/winter-course-registration-open-2026/",
    "url": "https://scienceclub.ae/winter-course-registration-open-2026/",
    "checked": "2026-11-26",
+   "added": "2026-11-20",
    "_id": "OPP-00220"
   },
   {
@@ -3216,6 +3248,7 @@
    "orgUrl": "https://www.gdrf.ai/",
    "url": "https://www.albayan.ae/news/uae/dubai/1566515",
    "checked": "2026-11-26",
+   "added": "2026-11-23",
    "_id": "OPP-00221"
   },
   {
@@ -3236,7 +3269,8 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.mediaoffice.abudhabi/en/energy/organised-by-department-of-energy-abu-dhabi-inaugural-abu-dhabi-water-power-week-special-water-edition-to-take-place/",
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
+   "added": "2026-11-24",
    "_id": "OPP-00223"
   },
   {
@@ -3257,6 +3291,7 @@
    "orgUrl": "https://mbrsg.ae/w/mbrsg-launches-executive-programme-on-ai-and-digital-transformation-for-arab-governments",
    "url": "https://emaratalyoum.com/business/local/2026-11-19-1.2104465",
    "checked": "2026-11-30",
+   "added": "2026-11-26",
    "_id": "OPP-00224"
   },
   {
@@ -3278,6 +3313,7 @@
    "verify": "مبدئي",
    "url": "https://emiratesscholar.com/ar/events/event-1074",
    "checked": "2026-11-28",
+   "added": "2026-11-28",
    "_id": "OPP-00225"
   }
  ]
