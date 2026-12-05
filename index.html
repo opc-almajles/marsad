@@ -891,7 +891,7 @@ footer{display:none!important}main.wrap{padding-bottom:0!important;margin-bottom
 </div><div class="advf"><button class="btn" id="fclear" type="button">مسح الفلاتر</button></div></details>
 <div id="opList"></div>
 <details class="how"><summary>كيف تُحسب درجة الأولوية؟</summary><p>من 100 نقطة: ارتباط المجال بعمل التشريع والرقابة (35)، قيمة المشاركة: تحدث أو جائزة أو ورشة أو حضور (30)، أهمية الجهة المنظمة (20)، قرب الموعد (15). الدرجة مستقلة عن موثوقية المعلومات، ولا تعني أن فرصة القبول مرتفعة.</p></details>
-</section></div><aside class="col-side"><section id="sec-dl" class="card" aria-label="مواعيد التقديم القريبة"><div class="sec-h"><div><h2>مواعيد التقديم القريبة</h2><span class="sub">آخر موعد للتسجيل أو الترشح</span></div></div><div id="dlList"></div></section></aside></div></section>
+</section><section id="sec-exp" class="card" aria-label="فعاليات متوقعة لم يُعلن موعدها" style="margin-top:16px"><div class="card-h"><div><h2>فعاليات متوقعة لم يُعلن موعدها</h2><div class="sub">فعاليات وجوائز سنوية متكررة، يظهر معها موعدها المعتاد إلى أن تعلن الجهة موعدها الرسمي</div></div><span class="chip" id="expCount"></span></div><div id="expList"></div></section></div><aside class="col-side"><section id="sec-dl" class="card" aria-label="مواعيد التقديم القريبة"><div class="sec-h"><div><h2>مواعيد التقديم القريبة</h2><span class="sub">آخر موعد للتسجيل أو الترشح</span></div></div><div id="dlList"></div></section></aside></div></section>
 
 
 
@@ -994,6 +994,7 @@ function keyDate(r){const t=today(),dl=parse(r.deadline),st=parse(r.start),en=pa
   if(dl&&dl>=t)return{d:dl,kind:"التقديم"};if(st&&st>=t)return{d:st,kind:"الموعد"};if(en&&en>=t)return{d:en,kind:"جارية حتى"};return{d:dl||st,kind:"انتهت"}}
 const live=r=>r.status!=="مغلق"&&keyDate(r).kind!=="انتهت";
 const undated=r=>!r.start&&!r.deadline&&r.status!=="مغلق";
+const isExp=r=>undated(r)&&r.status==="لم يُعلن";
 function score(r){
   const ds=domsOf(r);const rel=Math.max(.55,...ds.map(d=>REL[d]||.55));
   const p=pathOf(r);let val=p==="مشارك"?1:p==="جائزة"?.87:isWs(r)?.73:.53;if(r.status==="للعلم فقط")val=.2;
@@ -1006,7 +1007,8 @@ const bandChip=b=>b==="عالية"?"c-gold":b==="متوسطة"?"c-aw":"";
 const verChip=v=>v==="مؤكد رسمياً"?"c-ok":v==="تعارض"?"c-red":v==="غير مؤكد"?"c-amb":"";
 const pubChip=v=>v==="تم النشر"?"c-ok":v==="للعلم فقط"?"":"c-amb";
 const pubLbl=v=>v==="تم النشر"?"✓ منشور":v==="للعلم فقط"?"للعلم فقط":"لم يُنشر";
-let POSTERS={},OPALL=false;const posterOf=r=>POSTERS[r._id]||null;
+let POSTERS={},OPALL=false,EXPALL=false;
+function renderExp(src){const v=src.filter(isExp).sort((a,b)=>score(b).s-score(a).s);$("expCount").textContent=v.length+" فعالية";$("expList").innerHTML=v.length?v.slice(0,EXPALL?999:8).map(opRow).join("")+(v.length>8?'<div class="more"><button class="btn" type="button" data-expall>'+(EXPALL?'عرض أقل':'عرض كل الفعاليات المتوقعة ('+v.length+')')+'</button></div>':""):'<div class="empty">لا توجد فعاليات متوقعة ضمن التصفية الحالية.</div>'}const posterOf=r=>POSTERS[r._id]||null;
 function posterThumb(r){const p=posterOf(r);return p?'<button type="button" class="pst" data-open="'+esc(r._id)+'" aria-label="عرض دعوة: '+esc(r.title)+'"><img src="'+esc(p)+'" alt="" loading="lazy"><span>الدعوة</span></button>':''}
 function logoImg(r){const t=(r.organizer||"")+" "+(r.title||"");for(const l of LOGOS)if(l.kw.some(k=>t.includes(k)))return l;return null}
 function thumb(r,size){const l=logoImg(r);if(l)return '<span class="lg"><img src="'+l.src+'" alt="'+esc(r.organizer||"")+'"></span>';
@@ -1065,12 +1067,12 @@ function opRow(r){const k=keyDate(r),n=days(k.d),sc=score(r),p=pathOf(r);
   const pl=isAw(r)?"المشاركة في الجوائز":p==="مشارك"?"تحدث":isWs(r)?"ورشة":"حضور";
   return '<div class="op">'+thumb(r)+'<div style="flex:1;min-width:0"><button type="button" class="t" data-open="'+esc(r._id)+'" style="border:0;background:none;padding:0;cursor:pointer;text-align:start">'+esc(r.title)+'</button>'+
   '<div class="chips"><span class="chip">'+pl+'</span><span class="chip prio '+bandChip(sc.band)+'" title="'+esc(sc.why)+'">أولوية '+sc.band+' · '+sc.s+'/100</span></div>'+
-  '<div class="m" style="margin-top:4px">'+esc([r.emirate,domsOf(r)[0]].filter(Boolean).join(" · "))+(k.d?' · '+k.kind+': '+fmt(k.d):' · الموعد غير معلن')+'</div>'+
+  '<div class="m" style="margin-top:4px">'+esc([r.emirate,domsOf(r)[0]].filter(Boolean).join(" · "))+(k.d?' · '+k.kind+': '+fmt(k.d):(r.window?' · الموعد المتوقع: '+esc(r.window):' · الموعد غير معلن'))+'</div>'+
   (n!==null&&n>=0&&n<=7&&k.kind!=="انتهت"?'<div class="urg">'+(n===0?"اليوم":"يتبقى "+n+(n===1?" يوم":" أيام"))+(k.kind==="التقديم"?" على إغلاق التقديم":" على الموعد")+'</div>':'')+
   '</div>'+posterThumb(r)+'<button type="button" class="star" data-star="'+esc(r._id)+'" aria-pressed="'+(!!r.saved)+'" aria-label="'+(r.saved?"إزالة من المختارة":"حفظ في المختارة")+'">'+starSvg+'</button></div>'}
 
 function renderOpps(src){
-  let v=src.filter(r=>live(r)||undated(r));
+  let v=src.filter(r=>(live(r)||undated(r))&&!isExp(r));
   if(opTab==="ورش")v=v.filter(isWs);else if(opTab==="جائزة")v=v.filter(isAw);else if(opTab)v=v.filter(r=>pathOf(r)===opTab&&!isAw(r));
   v.sort((a,b)=>score(b).s-score(a).s||((keyDate(a).d||9e15)-(keyDate(b).d||9e15)));
   $("opCount").textContent=v.length+" فرصة";
@@ -1172,7 +1174,7 @@ function openDlg(id){const r=rows.find(x=>x._id===id);if(!r)return;const k=keyDa
 function render(){
   const src=rows.filter(r=>match(r));
   $("fcount").textContent=src.length+" نتيجة";
-  renderKpis();renderCal(rows.filter(r=>match(r,true)));renderOpps(src);renderCharts(rows.filter(r=>match(r,true)));renderSaved();renderAwards();renderReg(src);renderAlerts();renderDups();renderAuto();
+  renderKpis();renderCal(rows.filter(r=>match(r,true)));renderOpps(src);renderExp(rows.filter(r=>match(r,true)));renderCharts(rows.filter(r=>match(r,true)));renderSaved();renderAwards();renderReg(src);renderAlerts();renderDups();renderAuto();
   if($("dlg").open&&openDlg.id)openDlg(openDlg.id)}
 
 // filters init
@@ -1400,7 +1402,7 @@ function todayBadge(){const box=$("abToday");if(!box)return;const t=today(),ti=i
     const n=Math.round((P(r.start)-t)/864e5);lab=n===1?"غداً":"بعد "+n+(n<=10?" أيام":" يوماً");sub=P(r.start).getDate()+" "+AM[P(r.start).getMonth()]+(r.emirate?" · "+r.emirate:"")}
   box.innerHTML='<button type="button" class="ab-badge tdy" data-open="'+esc(r._id)+'" aria-label="'+(now.length?"فعالية اليوم":"الفعالية القادمة")+': '+esc(r.title)+'"><span class="ab-bi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"></path></svg></span><span><span class="tl"><i></i>'+(now.length?"فعالية اليوم":"الفعالية القادمة · "+lab)+'</span><b>'+esc(r.title)+'</b><small>'+esc(sub)+'</small></span></button>'}
 const R=render;render=function(){R.apply(this,arguments);try{yearStats();banner();week();dls();doms();orgs();calm();d21();awLimit();statsPlus();countUp()}catch(e){console.error(e)}};
-document.addEventListener("click",e=>{if(e.target.closest('[data-k="dl"]')){setTimeout(()=>$("sec-dl").scrollIntoView({behavior:"smooth"}),30);return}if(e.target.closest("[data-opall]")){OPALL=!OPALL;render();if(!OPALL)$("sec-opps").scrollIntoView({behavior:"smooth"});return}
+document.addEventListener("click",e=>{if(e.target.closest('[data-k="dl"]')){setTimeout(()=>$("sec-dl").scrollIntoView({behavior:"smooth"}),30);return}if(e.target.closest("[data-expall]")){EXPALL=!EXPALL;render();if(!EXPALL)$("sec-exp").scrollIntoView({behavior:"smooth"});return}if(e.target.closest("[data-opall]")){OPALL=!OPALL;render();if(!OPALL)$("sec-opps").scrollIntoView({behavior:"smooth"});return}
   const dm=e.target.closest("[data-dom]");if(dm){const s=$("f-dom");s.value=dm.dataset.dom;s.dispatchEvent(new Event("change",{bubbles:true}));$("sec-opps").scrollIntoView({behavior:"smooth"})}
   const og=e.target.closest("[data-org]");if(og){const q=$("f-q");q.value=og.dataset.org;q.dispatchEvent(new Event("input",{bubbles:true}));$("sec-opps").scrollIntoView({behavior:"smooth"})}});
 if(location.hash==="#sec-reg")$("regwrap").open=true;
