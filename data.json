@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -185,7 +185,7 @@
    "verify": "غير مؤكد",
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "_id": "OPP-00014"
   },
   {
@@ -334,7 +334,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "url": "https://www.albayan.ae/news/uae/education/1544689",
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "_id": "OPP-00029"
   },
   {
@@ -2514,7 +2514,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2536,7 +2536,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2557,7 +2557,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2579,7 +2579,7 @@
    "awardKind": [
     "مقالات"
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -2892,11 +2892,13 @@
    "path": "حضور",
    "type": "مؤتمر",
    "start": "2027-01-26",
-   "status": "قيد التحقق",
+   "end": "2027-01-28",
+   "deadline": "2027-01-26",
+   "status": "مفتوح",
    "verify": "مبدئي",
    "orgUrl": "https://www.uaeu.ac.ae/ar/conferences/index.shtml",
    "url": "https://conferences.uaeu.ac.ae/warms2027/en/index.shtml",
-   "checked": "2026-11-26",
+   "checked": "2026-12-05",
    "_id": "OPP-00202"
   },
   {
@@ -3369,6 +3371,26 @@
    "checked": "2026-12-04",
    "added": "2026-12-04",
    "_id": "OPP-00227"
+  },
+  {
+   "title": "مؤتمر آثار الإمارات 2026",
+   "organizer": "متحف زايد الوطني – دائرة الثقافة والسياحة أبوظبي (الجهة المنظمة غير مذكورة صراحة في المصدر)",
+   "etype": "محلية",
+   "emirate": "أبوظبي",
+   "domain": "الثقافة",
+   "domains": [
+    "الثقافة"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "status": "لم يُعلن",
+   "verify": "مبدئي",
+   "url": "https://www.almashhad.com/article/773112298002792-News/149731641519992",
+   "checked": "2026-12-05",
+   "added": "2026-12-05",
+   "_id": "OPP-00228"
   }
  ]
 }
