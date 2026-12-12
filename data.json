@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -149,11 +149,11 @@
    "type": "معرض",
    "start": "2026-12-07",
    "end": "2026-12-11",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.gitex.com/gitex-global-2026",
    "url": "https://www.nma.gov.ae/en/media-center/events",
-   "checked": "2026-11-16",
+   "checked": "2026-12-12",
    "_id": "OPP-00011"
   },
   {
@@ -186,7 +186,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "_id": "OPP-00014"
   },
   {
@@ -336,7 +336,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "url": "https://www.albayan.ae/news/uae/education/1544689",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "_id": "OPP-00029"
   },
   {
@@ -2517,7 +2517,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2539,7 +2539,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2560,7 +2560,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2584,7 +2584,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3346,7 +3346,7 @@
    "verify": "مبدئي",
    "orgUrl": "https://tickets.zayednationalmuseum.ae/ar/product-details?id=e5c9fcbb-53c5-f111-a05a-7ced8d7a9e6b",
    "url": "https://www.almashhad.com/article/773112298002792-News/149731641519992",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-12-05",
    "_id": "OPP-00228"
   },
@@ -3368,7 +3368,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabiculture.ae/en/events/gcc-heritage-and-oral-history-conference",
    "url": "https://tinyurl.com/mv285u3t",
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "added": "2026-12-05",
    "_id": "OPP-00229"
   },
@@ -3527,7 +3527,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.zawya.com/en/press-release/events-and-conferences/1-billion-followers-summit-concludes-next-edition-set-from-8-to-10-january-2027-pivdr3n7",
-   "checked": "2026-12-07",
+   "checked": "2026-12-12",
    "added": "2026-12-05",
    "_id": "OPP-00237"
   },
@@ -3634,7 +3634,7 @@
    "verify": "غير مؤكد",
    "url": "https://al-ain.com/article/emirates-family-policies-2026",
    "window": "الأسبوع الأخير من يناير 2027",
-   "checked": "2026-12-07",
+   "checked": "2026-12-12",
    "added": "2026-12-05",
    "_id": "OPP-00242"
   },
@@ -3875,7 +3875,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.wam.ae/en/article/171xsro-tenth-annual-arab-fiscal-forum-opens-dubai",
    "window": "31 يناير أو 1 فبراير 2027 عشية القمة العالمية للحكومات",
-   "checked": "2026-12-05",
+   "checked": "2026-12-12",
    "added": "2026-12-05",
    "_id": "OPP-00254"
   },
@@ -4317,7 +4317,7 @@
    "verify": "مبدئي",
    "url": "https://www.albayan.ae/culture-art/1569407",
    "window": "ديسمبر 2026 (الأيام والأوقات لم تُذكر)",
-   "checked": "2026-12-08",
+   "checked": "2026-12-12",
    "added": "2026-12-06",
    "_id": "OPP-00274"
   },
@@ -4386,6 +4386,48 @@
    "checked": "2026-12-11",
    "added": "2026-12-11",
    "_id": "OPP-00278"
+  },
+  {
+   "title": "ملتقى برنامج دبي الدولي للكتابة – النسخة الأولى",
+   "organizer": "مؤسسة محمد بن راشد آل مكتوم للمعرفة",
+   "etype": "محلية",
+   "emirate": "دبي",
+   "domain": "الثقافة",
+   "domains": [
+    "الثقافة",
+    "الإعلام"
+   ],
+   "path": "حضور",
+   "type": "ملتقى",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "status": "لم يُعلن",
+   "verify": "مبدئي",
+   "url": "https://www.alkhaleej.ae/2026-12-08/ثقافة/يوميات-ثقافية/20-فعالية-في-النسخة-الأولى-من-ملتقى-دبي-للكتابة",
+   "checked": "2026-12-12",
+   "added": "2026-12-12",
+   "_id": "OPP-00279"
+  },
+  {
+   "title": "ندوة أسرية «وفي ختام عام الأسرة» ضمن الملتقى المجتمعي الشتوي «حياكم»",
+   "organizer": "دائرة الشؤون الإسلامية والعمل الخيري بدبي بالتعاون مع مركز إرادة للعلاج والتأهيل",
+   "etype": "محلية",
+   "emirate": "دبي",
+   "domain": "الشؤون الاجتماعية",
+   "domains": [
+    "الشؤون الاجتماعية",
+    "الشؤون الإسلامية والأوقاف"
+   ],
+   "path": "حضور",
+   "type": "ندوة",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "url": "https://www.albayan.ae/news/uae/1570145",
+   "checked": "2026-12-12",
+   "added": "2026-12-12",
+   "_id": "OPP-00280"
   }
  ]
 }
