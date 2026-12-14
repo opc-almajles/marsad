@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -186,7 +186,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "_id": "OPP-00014"
   },
   {
@@ -281,7 +281,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabisustainabilityweek.com/ar/adsw/adsw-2027/adsw-events/adsw-summit",
    "url": "https://www.mediaoffice.abudhabi/ar/abu-dhabi-events/abu-dhabi-sustainability-week-and-zayed-sustainability-prize-award-ceremony/",
-   "checked": "2026-11-11",
+   "checked": "2026-12-14",
    "_id": "OPP-00022"
   },
   {
@@ -320,7 +320,7 @@
     "تميز مؤسسي",
     "بحوث ودراسات"
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-14",
    "_id": "OPP-00024"
   },
   {
@@ -336,7 +336,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "url": "https://www.albayan.ae/news/uae/education/1544689",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "_id": "OPP-00029"
   },
   {
@@ -1598,7 +1598,7 @@
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://u.dscd.ae/3gstr01",
-   "checked": "2026-11-05",
+   "checked": "2026-12-14",
    "_id": "OPP-00121"
   },
   {
@@ -1614,7 +1614,7 @@
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://u.dscd.ae/3gstr01",
-   "checked": "2026-11-05",
+   "checked": "2026-12-14",
    "_id": "OPP-00122"
   },
   {
@@ -1630,7 +1630,7 @@
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://u.dscd.ae/3gstr01",
-   "checked": "2026-11-05",
+   "checked": "2026-12-14",
    "_id": "OPP-00123"
   },
   {
@@ -2495,7 +2495,7 @@
     "تميز مؤسسي",
     "تميز فردي"
    ],
-   "checked": "2026-11-11",
+   "checked": "2026-12-14",
    "added": "2026-11-06",
    "_id": "OPP-00177"
   },
@@ -2517,7 +2517,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2539,7 +2539,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2560,7 +2560,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2584,7 +2584,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3168,7 +3168,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.dipmf.ae",
    "url": "https://www.albayan.ae/news/uae/1558768",
-   "checked": "2026-11-26",
+   "checked": "2026-12-14",
    "_id": "OPP-00218"
   },
   {
@@ -3346,7 +3346,7 @@
    "verify": "مبدئي",
    "orgUrl": "https://tickets.zayednationalmuseum.ae/ar/product-details?id=e5c9fcbb-53c5-f111-a05a-7ced8d7a9e6b",
    "url": "https://www.almashhad.com/article/773112298002792-News/149731641519992",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00228"
   },
@@ -3368,7 +3368,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabiculture.ae/en/events/gcc-heritage-and-oral-history-conference",
    "url": "https://tinyurl.com/mv285u3t",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00229"
   },
@@ -3394,7 +3394,7 @@
    "_id": "OPP-00230"
   },
   {
-   "title": "المنتدى الإقليمي للبيانات والتنمية المجتمعية – الدورة الثالثة (يناير 2027)",
+   "title": "المنتدى الإقليمي للبيانات والتنمية المجتمعية – الدورة الثانية (المؤجلة إلى 20–21 يناير 2027)",
    "organizer": "دائرة الإحصاء والتنمية المجتمعية – حكومة الشارقة",
    "etype": "محلية",
    "emirate": "الشارقة",
@@ -3405,10 +3405,12 @@
    ],
    "path": "حضور",
    "type": "منتدى",
+   "start": "2027-01-20",
+   "end": "2027-01-21",
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.alkhaleej.ae/2026-04-29/الإمارات/أخبار-الدار/المنتدى-الإقليمي-للبيانات-يعقد-بالشارقة-في-يناير2027",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00231"
   },
@@ -3427,7 +3429,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.worldgovernmentssummit.org/media-hub/news/detail/global-government-regulatory-justice-forum-convenes-in-dubai",
    "window": "ضمن أيام القمة العالمية للحكومات 1–3 فبراير 2027",
-   "checked": "2026-12-10",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00232"
   },
@@ -3447,7 +3449,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.emaratalyoum.com/local-section/other/2026-02-10-1.2014444",
    "window": "غير ثابت: الدورة السادسة نوفمبر 2024، والسابعة فبراير 2026",
-   "checked": "2026-12-10",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00233"
   },
@@ -3634,7 +3636,7 @@
    "verify": "غير مؤكد",
    "url": "https://al-ain.com/article/emirates-family-policies-2026",
    "window": "الأسبوع الأخير من يناير 2027",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00242"
   },
@@ -3653,7 +3655,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.mediaoffice.abudhabi/ar/security/organised-by-emergencies-crises-and-disasters-management-centre-abu-dhabi-murona-forum-2026-to-take-place-in-the-emirate/",
    "window": "أواخر يناير 2027",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00243"
   },
@@ -3875,7 +3877,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.wam.ae/en/article/171xsro-tenth-annual-arab-fiscal-forum-opens-dubai",
    "window": "31 يناير أو 1 فبراير 2027 عشية القمة العالمية للحكومات",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00254"
   },
@@ -4011,7 +4013,7 @@
    "verify": "غير مؤكد",
    "url": "https://sharjah24.ae/ar/Articles/2026/01/27/mm06",
    "window": "فبراير 2027 (غير مؤكد)",
-   "checked": "2026-12-05",
+   "checked": "2026-12-14",
    "added": "2026-12-05",
    "_id": "OPP-00261"
   },
@@ -4317,7 +4319,7 @@
    "verify": "مبدئي",
    "url": "https://www.albayan.ae/culture-art/1569407",
    "window": "ديسمبر 2026 (الأيام والأوقات لم تُذكر)",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-06",
    "_id": "OPP-00274"
   },
@@ -4383,7 +4385,7 @@
    "verify": "مبدئي",
    "url": "https://www.aletihad.ae/news/الإمارات/4638921/الأسرة-والمجتمع-أبرز-المحاور-في--مؤتمر-عجمان",
    "window": "يناير 2027 (غير مؤكد؛ الدورة العاشرة عُقدت 20–21 يناير 2026 في جامعة عجمان)",
-   "checked": "2026-12-11",
+   "checked": "2026-12-14",
    "added": "2026-12-11",
    "_id": "OPP-00278"
   },
@@ -4404,7 +4406,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.alkhaleej.ae/2026-12-08/ثقافة/يوميات-ثقافية/20-فعالية-في-النسخة-الأولى-من-ملتقى-دبي-للكتابة",
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "added": "2026-12-12",
    "_id": "OPP-00279"
   },
@@ -4424,7 +4426,7 @@
    "end": "2026-12-15",
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "added": "2026-12-12",
    "_id": "OPP-00281"
   }
