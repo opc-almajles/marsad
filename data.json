@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -186,7 +186,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "_id": "OPP-00014"
   },
   {
@@ -2517,7 +2517,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2539,7 +2539,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2560,7 +2560,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2584,7 +2584,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3342,11 +3342,11 @@
    "type": "مؤتمر",
    "start": "2026-12-13",
    "end": "2026-12-14",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مبدئي",
    "orgUrl": "https://tickets.zayednationalmuseum.ae/ar/product-details?id=e5c9fcbb-53c5-f111-a05a-7ced8d7a9e6b",
    "url": "https://www.almashhad.com/article/773112298002792-News/149731641519992",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00228"
   },
@@ -3368,7 +3368,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabiculture.ae/en/events/gcc-heritage-and-oral-history-conference",
    "url": "https://tinyurl.com/mv285u3t",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00229"
   },
@@ -3429,7 +3429,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.worldgovernmentssummit.org/media-hub/news/detail/global-government-regulatory-justice-forum-convenes-in-dubai",
    "window": "ضمن أيام القمة العالمية للحكومات 1–3 فبراير 2027",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00232"
   },
@@ -3449,7 +3449,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.emaratalyoum.com/local-section/other/2026-02-10-1.2014444",
    "window": "غير ثابت: الدورة السادسة نوفمبر 2024، والسابعة فبراير 2026",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00233"
   },
@@ -3817,7 +3817,7 @@
    "verify": "غير مؤكد",
    "url": "https://mediaoffice.ae/en/news/2026/august/25-08/emirati-women-forum-2026-kicks-off-tomorrow",
    "window": "أواخر أغسطس 2027 بالتزامن مع يوم المرأة الإماراتية (28 أغسطس)",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00251"
   },
@@ -3877,7 +3877,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.wam.ae/en/article/171xsro-tenth-annual-arab-fiscal-forum-opens-dubai",
    "window": "31 يناير أو 1 فبراير 2027 عشية القمة العالمية للحكومات",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00254"
   },
@@ -3897,7 +3897,7 @@
    "verify": "غير مؤكد",
    "url": "https://mediaoffice.ae/en/news/2026/february/18-02/dubai-ai-week-2026",
    "window": "أبريل 2027 (6–9 أبريل 2026)",
-   "checked": "2026-12-05",
+   "checked": "2026-12-15",
    "added": "2026-12-05",
    "_id": "OPP-00255"
   },
@@ -4319,7 +4319,7 @@
    "verify": "مبدئي",
    "url": "https://www.albayan.ae/culture-art/1569407",
    "window": "ديسمبر 2026 (الأيام والأوقات لم تُذكر)",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-06",
    "_id": "OPP-00274"
   },
@@ -4406,7 +4406,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.alkhaleej.ae/2026-12-08/ثقافة/يوميات-ثقافية/20-فعالية-في-النسخة-الأولى-من-ملتقى-دبي-للكتابة",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-12",
    "_id": "OPP-00279"
   },
@@ -4426,7 +4426,7 @@
    "end": "2026-12-15",
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "added": "2026-12-12",
    "_id": "OPP-00281"
   }
