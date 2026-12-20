@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -4465,10 +4465,10 @@
    "type": "جلسة حوارية",
    "start": "2026-12-19",
    "end": "2026-12-19",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=d9HBVvQenUyTk2qVYv9EEhCWjcjnwYxHqfps8NdOat9UODlFMEVSSVpRMTAwUzYyUlhaS0NEM0VDRC4u&route=shorturl",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "added": "2026-12-18",
    "_id": "OPP-00283"
   },
