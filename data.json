@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -170,7 +170,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.worldgovernmentssummit.org",
    "url": "https://mediaoffice.ae/en/news/2026/february/08-02/guided-by-the-vision-of-uae-president-and-mohammed-bin-rashid-wgs2027-set-from-1-to-3-feb",
-   "checked": "2026-12-05",
+   "checked": "2026-12-21",
    "_id": "OPP-00013"
   },
   {
@@ -186,7 +186,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "_id": "OPP-00014"
   },
   {
@@ -211,7 +211,7 @@
     "ابتكار ومشاريع"
    ],
    "window": "يُفتح الترشح بين مايو ويوليو ويُغلق أواخر يوليو أو أغسطس 2027",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "_id": "OPP-00016"
   },
   {
@@ -281,7 +281,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabisustainabilityweek.com/ar/adsw/adsw-2027/adsw-events/adsw-summit",
    "url": "https://www.mediaoffice.abudhabi/ar/abu-dhabi-events/abu-dhabi-sustainability-week-and-zayed-sustainability-prize-award-ceremony/",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "_id": "OPP-00022"
   },
   {
@@ -336,7 +336,7 @@
    "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "url": "https://www.albayan.ae/news/uae/education/1544689",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "_id": "OPP-00029"
   },
   {
@@ -2517,7 +2517,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2539,7 +2539,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2560,7 +2560,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2584,7 +2584,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2026-12-19",
+   "checked": "2026-12-21",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3410,7 +3410,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.alkhaleej.ae/2026-04-29/الإمارات/أخبار-الدار/المنتدى-الإقليمي-للبيانات-يعقد-بالشارقة-في-يناير2027",
-   "checked": "2026-12-16",
+   "checked": "2026-12-21",
    "added": "2026-12-05",
    "_id": "OPP-00231"
   },
@@ -4516,6 +4516,27 @@
    "checked": "2026-12-19",
    "added": "2026-12-19",
    "_id": "OPP-00285"
+  },
+  {
+   "title": "المؤتمر الدولي الرابع لحوار الحضارات والتسامح 2027",
+   "organizer": "مركز باحثي الإمارات للبحوث والدراسات بالشراكة مع وزارة التسامح والتعايش",
+   "etype": "محلية",
+   "emirate": "أبوظبي",
+   "domain": "الشؤون الاجتماعية",
+   "domains": [
+    "الشؤون الاجتماعية",
+    "الثقافة",
+    "الإعلام"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "status": "لم يُعلن",
+   "verify": "غير مؤكد",
+   "url": "https://www.wam.ae/en/article/179bklk-idct-2026-abu-dhabi-highlights-family-education",
+   "window": "الربع الأول أو الثاني من 2027 (الدورة الأولى فبراير 2024، والثالثة 3–5 يونيو 2026)",
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "_id": "OPP-00286"
   }
  ]
 }
