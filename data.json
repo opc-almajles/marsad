@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "opps": [
+  {
+   "title": "ملتقى الشركاء والمشاركة الرقمية",
+   "organizer": "وزارة المالية",
+   "etype": "اتحادية",
+   "emirate": "أبوظبي",
+   "domain": "المالية",
+   "domains": [
+    "المالية"
+   ],
+   "path": "حضور",
+   "type": "ملتقى",
+   "start": "2026-11-12",
+   "status": "مغلق",
+   "verify": "مبدئي",
+   "orgUrl": "https://shorturl.at/QRcve",
+   "url": "https://www.instagram.com/p/DfWhcG8RekG/",
+   "checked": "2026-11-16",
+   "added": "2026-11-05",
+   "_id": "9uogcxh1xrfns75hxl5c"
+  },
   {
    "title": "معرض الشارقة الدولي للكتاب – الدورة 45",
    "organizer": "هيئة الشارقة للكتاب",
@@ -150,7 +170,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.worldgovernmentssummit.org",
    "url": "https://mediaoffice.ae/en/news/2026/february/08-02/guided-by-the-vision-of-uae-president-and-mohammed-bin-rashid-wgs2027-set-from-1-to-3-feb",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "_id": "OPP-00013"
   },
   {
@@ -166,7 +186,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "_id": "OPP-00014"
   },
   {
@@ -291,7 +311,7 @@
    "type": "جائزة",
    "start": "2026-07-15",
    "deadline": "2026-12-31",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://khaward.ae/en/",
    "url": "https://www.mediaoffice.abudhabi/en/education/khalifa-award-for-education-an-opens-nominations-for-20th-edition/",
@@ -300,7 +320,7 @@
     "تميز مؤسسي",
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "_id": "OPP-00024"
   },
   {
@@ -1607,10 +1627,10 @@
    "type": "دورة",
    "start": "2026-12-30",
    "end": "2026-12-31",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://u.dscd.ae/3gstr01",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "_id": "OPP-00123"
   },
   {
@@ -2467,7 +2487,7 @@
    "path": "جائزة",
    "type": "جائزة",
    "deadline": "2026-12-31",
-   "status": "مفتوح",
+   "status": "مغلق",
    "verify": "مبدئي",
    "orgUrl": "https://www.spfa.ae",
    "url": "https://www.alkhaleej.ae/2026-07-15/اقتصاد/أسواق-الإمارات/جائزة-الشارقة-في-المالية-العامة-تطلق-دورتها-الرابعة-من-القاهرة",
@@ -2475,7 +2495,7 @@
     "تميز مؤسسي",
     "تميز فردي"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-11-06",
    "_id": "OPP-00177"
   },
@@ -2497,7 +2517,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2519,7 +2539,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2540,7 +2560,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2564,7 +2584,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3390,7 +3410,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.alkhaleej.ae/2026-04-29/الإمارات/أخبار-الدار/المنتدى-الإقليمي-للبيانات-يعقد-بالشارقة-في-يناير2027",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-12-05",
    "_id": "OPP-00231"
   },
@@ -3509,7 +3529,7 @@
    "status": "لم يُعلن",
    "verify": "مبدئي",
    "url": "https://www.zawya.com/en/press-release/events-and-conferences/1-billion-followers-summit-concludes-next-edition-set-from-8-to-10-january-2027-pivdr3n7",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "added": "2026-12-05",
    "_id": "OPP-00237"
   },
@@ -3993,7 +4013,7 @@
    "verify": "غير مؤكد",
    "url": "https://sharjah24.ae/ar/Articles/2026/01/27/mm06",
    "window": "فبراير 2027 (غير مؤكد)",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "added": "2026-12-05",
    "_id": "OPP-00261"
   },
@@ -4295,11 +4315,11 @@
    ],
    "path": "حضور",
    "type": "جلسة حوارية",
-   "status": "لم يُعلن",
+   "status": "مغلق",
    "verify": "مبدئي",
    "url": "https://www.albayan.ae/culture-art/1569407",
    "window": "ديسمبر 2026 (الأيام والأوقات لم تُذكر)",
-   "checked": "2026-12-17",
+   "checked": "2027-01-01",
    "added": "2026-12-06",
    "_id": "OPP-00274"
   },
@@ -4365,7 +4385,7 @@
    "verify": "مبدئي",
    "url": "https://www.aletihad.ae/news/الإمارات/4638921/الأسرة-والمجتمع-أبرز-المحاور-في--مؤتمر-عجمان",
    "window": "يناير 2027 (غير مؤكد؛ الدورة العاشرة عُقدت 20–21 يناير 2026 في جامعة عجمان)",
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "added": "2026-12-11",
    "_id": "OPP-00278"
   },
@@ -4623,26 +4643,6 @@
    "checked": "2026-12-28",
    "added": "2026-12-28",
    "_id": "OPP-00291"
-  },
-  {
-   "title": "ملتقى الشركاء والمشاركة الرقمية",
-   "organizer": "وزارة المالية",
-   "etype": "اتحادية",
-   "emirate": "أبوظبي",
-   "domain": "المالية",
-   "domains": [
-    "المالية"
-   ],
-   "path": "حضور",
-   "type": "ملتقى",
-   "start": "2026-11-12",
-   "status": "مغلق",
-   "verify": "مبدئي",
-   "orgUrl": "https://shorturl.at/QRcve",
-   "url": "https://www.instagram.com/p/DfWhcG8RekG/",
-   "checked": "2026-11-16",
-   "added": "2026-11-05",
-   "_id": "9uogcxh1xrfns75hxl5c"
   }
  ]
 }
