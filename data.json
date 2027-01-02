@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "opps": [
   {
    "title": "ملتقى الشركاء والمشاركة الرقمية",
@@ -161,14 +161,17 @@
    "organizer": "مؤسسة القمة العالمية للحكومات",
    "etype": "اتحادية",
    "emirate": "دبي",
-   "domain": "الاقتصاد",
+   "domain": "الشؤون التشريعية والطعون",
+   "domains": [
+    "الشؤون التشريعية والطعون"
+   ],
    "path": "فعالية",
    "type": "مؤتمر",
    "start": "2027-02-01",
    "end": "2027-02-03",
    "status": "لم يُعلن",
    "verify": "مؤكد رسمياً",
-   "orgUrl": "https://www.worldgovernmentssummit.org",
+   "orgUrl": "https://www.worldgovernmentssummit.org/events/2027",
    "url": "https://mediaoffice.ae/en/news/2026/february/08-02/guided-by-the-vision-of-uae-president-and-mohammed-bin-rashid-wgs2027-set-from-1-to-3-feb",
    "checked": "2027-01-01",
    "_id": "OPP-00013"
@@ -186,7 +189,7 @@
    "orgUrl": "https://arabmediasummit.ae/",
    "url": "https://arabmediasummit.ae/media-center/news",
    "window": "بين الربع الثاني والثالث من 2027 (2025: 26–28 مايو؛ 2026: 15–17 سبتمبر)",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "_id": "OPP-00014"
   },
   {
@@ -281,7 +284,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://abudhabisustainabilityweek.com/ar/adsw/adsw-2027/adsw-events/adsw-summit",
    "url": "https://www.mediaoffice.abudhabi/ar/abu-dhabi-events/abu-dhabi-sustainability-week-and-zayed-sustainability-prize-award-ceremony/",
-   "checked": "2026-12-21",
+   "checked": "2027-01-01",
    "_id": "OPP-00022"
   },
   {
@@ -1639,15 +1642,20 @@
    "etype": "محلية",
    "emirate": "الشارقة",
    "domain": "التعليم",
-   "path": "تحدث",
-   "type": "دعوة متحدثين",
+   "domains": [
+    "التعليم",
+    "الشباب",
+    "الشؤون الاجتماعية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
    "start": "2027-03-27",
    "end": "2027-03-28",
    "deadline": "2026-11-30",
-   "status": "مغلق",
+   "status": "مفتوح",
    "verify": "مؤكد رسمياً",
-   "orgUrl": "https://summit.sea.ac.ae/event/ad5b3eb3-9e2d-4027-8b0f-cbb7538c6eab/home-arabic",
-   "checked": "2026-12-02",
+   "orgUrl": "https://summit.sea.ac.ae/event/ad5b3eb3-9e2d-4027-8b0f-cbb7538c6eab/home",
+   "checked": "2027-01-01",
    "_id": "OPP-00124"
   },
   {
@@ -2517,7 +2525,7 @@
     "بحوث ودراسات"
    ],
    "window": "إطلاق الدورة السابعة متوقع في يوليو 2027، والتقديم حتى أكتوبر",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-11-06",
    "_id": "OPP-00179"
   },
@@ -2539,7 +2547,7 @@
     "تميز فردي",
     "تميز مؤسسي"
    ],
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-11-06",
    "_id": "OPP-00180"
   },
@@ -2560,7 +2568,7 @@
    "awardKind": [
     "بحوث ودراسات"
    ],
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-11-06",
    "_id": "OPP-00181"
   },
@@ -2584,7 +2592,7 @@
     "مقالات"
    ],
    "window": "يُفتح التقديم 16 يناير 2027",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-11-06",
    "_id": "OPP-00183"
   },
@@ -3167,8 +3175,8 @@
    "status": "مفتوح",
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.dipmf.ae/ar/12th-dubai-international-project-management-forum/",
-   "url": "https://www.albayan.ae/news/uae/1558768",
-   "checked": "2026-12-18",
+   "url": "https://www.dipmf.ae/en/agenda/",
+   "checked": "2027-01-01",
    "_id": "OPP-00218"
   },
   {
@@ -3408,9 +3416,10 @@
    "start": "2027-01-20",
    "end": "2027-01-21",
    "status": "لم يُعلن",
-   "verify": "مبدئي",
+   "verify": "مؤكد رسمياً",
+   "orgUrl": "https://dcdf.ae/en",
    "url": "https://www.alkhaleej.ae/2026-04-29/الإمارات/أخبار-الدار/المنتدى-الإقليمي-للبيانات-يعقد-بالشارقة-في-يناير2027",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00231"
   },
@@ -3429,7 +3438,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.worldgovernmentssummit.org/media-hub/news/detail/global-government-regulatory-justice-forum-convenes-in-dubai",
    "window": "ضمن أيام القمة العالمية للحكومات 1–3 فبراير 2027",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00232"
   },
@@ -3526,10 +3535,11 @@
    "type": "مؤتمر",
    "start": "2027-01-08",
    "end": "2027-01-10",
-   "status": "لم يُعلن",
+   "status": "مفتوح",
    "verify": "مبدئي",
-   "url": "https://www.zawya.com/en/press-release/events-and-conferences/1-billion-followers-summit-concludes-next-edition-set-from-8-to-10-january-2027-pivdr3n7",
-   "checked": "2027-01-01",
+   "orgUrl": "https://www.1billionsummit.com/2027-agenda",
+   "url": "https://www.1billionsummit.com/2027-agenda",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00237"
   },
@@ -3615,7 +3625,7 @@
    "verify": "مؤكد رسمياً",
    "orgUrl": "https://www.sharjah.ac.ae/ar/Research/Conferences/wirf2027",
    "url": "https://www.sharjah.ac.ae/News/University-of-Sharjah-to-Host-Sixth-Women-in-Research-Forum",
-   "checked": "2026-12-05",
+   "checked": "2027-01-01",
    "added": "2026-12-05",
    "_id": "OPP-00241"
   },
@@ -3636,7 +3646,7 @@
    "verify": "غير مؤكد",
    "url": "https://al-ain.com/article/emirates-family-policies-2026",
    "window": "الأسبوع الأخير من يناير 2027",
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00242"
   },
@@ -3655,7 +3665,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.mediaoffice.abudhabi/ar/security/organised-by-emergencies-crises-and-disasters-management-centre-abu-dhabi-murona-forum-2026-to-take-place-in-the-emirate/",
    "window": "أواخر يناير 2027",
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00243"
   },
@@ -3877,7 +3887,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.wam.ae/en/article/171xsro-tenth-annual-arab-fiscal-forum-opens-dubai",
    "window": "31 يناير أو 1 فبراير 2027 عشية القمة العالمية للحكومات",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00254"
   },
@@ -4013,7 +4023,7 @@
    "verify": "غير مؤكد",
    "url": "https://sharjah24.ae/ar/Articles/2026/01/27/mm06",
    "window": "فبراير 2027 (غير مؤكد)",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00261"
   },
@@ -4063,7 +4073,7 @@
     "تميز مؤسسي"
    ],
    "window": "يُفتح أواخر يناير ويُغلق منتصف يونيو 2027",
-   "checked": "2026-12-09",
+   "checked": "2027-01-02",
    "added": "2026-12-05",
    "_id": "OPP-00263"
   },
@@ -4385,7 +4395,7 @@
    "verify": "مبدئي",
    "url": "https://www.aletihad.ae/news/الإمارات/4638921/الأسرة-والمجتمع-أبرز-المحاور-في--مؤتمر-عجمان",
    "window": "يناير 2027 (غير مؤكد؛ الدورة العاشرة عُقدت 20–21 يناير 2026 في جامعة عجمان)",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "added": "2026-12-11",
    "_id": "OPP-00278"
   },
@@ -4488,9 +4498,9 @@
    "end": "2027-01-24",
    "status": "للعلم فقط",
    "verify": "مبدئي",
-   "orgUrl": "https://www.idexuae.ae/en/features/international-defence-conference-idc",
+   "orgUrl": "https://www.idc-uae.com/en/idc-agenda",
    "url": "https://www.alkhaleej.ae/2026-12-15/الإمارات/أخبار-الدار/التوازن-ينظم-مؤتمر-الدفاع-الدولي-idc-2027-في-24-يناير",
-   "checked": "2026-12-19",
+   "checked": "2027-01-01",
    "added": "2026-12-19",
    "_id": "OPP-00284"
   },
@@ -4534,7 +4544,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.wam.ae/en/article/179bklk-idct-2026-abu-dhabi-highlights-family-education",
    "window": "الربع الأول أو الثاني من 2027 (الدورة الأولى فبراير 2024، والثالثة 3–5 يونيو 2026)",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "added": "2026-12-21",
    "_id": "OPP-00286"
   },
@@ -4577,7 +4587,7 @@
    "verify": "غير مؤكد",
    "url": "https://www.alkhaleej.ae/2026-01-16/الإمارات-للدراسات-ينظم-ندوة-17-يناير-العزم-والهمة-6265996/أخبار-من-الإمارات/أخبار-الدار",
    "window": "حول 17 يناير 2027 (ذكرى يوم العزم؛ دورة 2026 عُقدت نحو 16 يناير 2026)",
-   "checked": "2026-12-31",
+   "checked": "2027-01-02",
    "added": "2026-12-25",
    "_id": "OPP-00288"
   },
@@ -4597,7 +4607,7 @@
    "verify": "مبدئي",
    "url": "https://www.emaratalyoum.com/life/four-sides/2026-01-08-1.2004042",
    "window": "يناير 2027 (غير مؤكد؛ الدورة الثانية عُقدت 12–13 يناير 2026 في مقر هيئة الشارقة للكتاب)",
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "added": "2026-12-26",
    "_id": "OPP-00289"
   },
@@ -4643,6 +4653,537 @@
    "checked": "2026-12-28",
    "added": "2026-12-28",
    "_id": "OPP-00291"
+  },
+  {
+   "title": "القمة العالمية لطاقة المستقبل 2027",
+   "organizer": "مصدر (ضمن أسبوع أبوظبي للاستدامة)",
+   "etype": "محلية",
+   "emirate": "أبوظبي",
+   "domain": "الطاقة",
+   "domains": [
+    "الطاقة",
+    "البيئة والثروات الطبيعية",
+    "البنية التحتية والنقل والمواصلات"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.worldfutureenergysummit.com/en-gb/show-programme.html",
+   "url": "https://www.worldfutureenergysummit.com/en-gb/show-programme.html",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00292"
+  },
+  {
+   "title": "مؤتمر الأمن السيبراني – إنترسك 2027",
+   "organizer": "ميسي فرانكفورت الشرق الأوسط",
+   "emirate": "دبي",
+   "domain": "الشؤون الأمنية",
+   "domains": [
+    "الشؤون الأمنية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/programme-events/cyber-security-conference.html",
+   "url": "https://intersecglobal.ae.messefrankfurt.com/dubai/en/programme-events/cyber-security-conference.html",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00293"
+  },
+  {
+   "title": "القمة العالمية للجاهزية – الدورة الأولى",
+   "organizer": "ميسي فرانكفورت الشرق الأوسط (ضمن معرض إنترسك العالمي 2027)",
+   "emirate": "دبي",
+   "domain": "الشؤون الأمنية",
+   "domains": [
+    "الشؤون الأمنية",
+    "الشؤون الخارجية"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.wam.ae/en/article/c3z9lzm-dubai-host-inaugural-global-readiness-summit",
+   "url": "https://www.wam.ae/en/article/c3z9lzm-dubai-host-inaugural-global-readiness-summit",
+   "checked": "2027-01-02",
+   "added": "2027-01-01",
+   "_id": "OPP-00294"
+  },
+  {
+   "title": "المؤتمر الدولي للنهوض بالمستقبل المستدام ICASF 2027",
+   "organizer": "جامعة أبوظبي",
+   "emirate": "أبوظبي",
+   "domain": "البيئة والثروات الطبيعية",
+   "domains": [
+    "البيئة والثروات الطبيعية",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-01-13",
+   "end": "2027-01-15",
+   "status": "مغلق",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.adu.ac.ae/global-mobility/international-conferences/islm/2nd-islm/about-icasf-2027",
+   "url": "https://www.adu.ac.ae/global-mobility/international-conferences/islm/2nd-islm/about-icasf-2027",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00295"
+  },
+  {
+   "title": "مؤتمر الشرق الأوسط لاقتصاديات الصحة 2027",
+   "organizer": "فرع ISPOR في الإمارات",
+   "emirate": "أبوظبي",
+   "domain": "الصحة",
+   "domains": [
+    "الصحة",
+    "المالية",
+    "الاقتصاد"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://ispor-uae.com/ispor-uae-chapter-middle-east-conference-2027/",
+   "url": "https://ispor-uae.com/ispor-uae-chapter-middle-east-conference-2027/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00297"
+  },
+  {
+   "title": "قمة WE-ERA للمرأة في التعليم",
+   "organizer": "WE-ERA Connect",
+   "emirate": "أبوظبي",
+   "domain": "التعليم",
+   "domains": [
+    "التعليم",
+    "الشؤون الاجتماعية"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://we-eraconnect.com/",
+   "url": "https://we-eraconnect.com/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00298"
+  },
+  {
+   "title": "قمة التعليم الذكي 4.0",
+   "organizer": "قمة التعليم الذكي (Smart Edu Summit)",
+   "emirate": "دبي",
+   "domain": "التعليم",
+   "domains": [
+    "التعليم",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://smartedusummit.com/",
+   "url": "https://smartedusummit.com/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00299"
+  },
+  {
+   "title": "قمة القيادات الصحية العالمية – دبي",
+   "organizer": "معرض الصحة العالمي (World Health Expo)",
+   "emirate": "دبي",
+   "domain": "الصحة",
+   "domains": [
+    "الصحة",
+    "الشؤون الاجتماعية"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "status": "للعلم فقط",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.worldhealthexpo.com/events/leaders/dubai/",
+   "url": "https://www.worldhealthexpo.com/events/leaders/dubai/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00300"
+  },
+  {
+   "title": "مؤتمر إعادة تصور المجتمع: رؤى متعددة التخصصات",
+   "organizer": "جامعة أبوظبي",
+   "emirate": "أبوظبي",
+   "domain": "الشؤون الاجتماعية",
+   "domains": [
+    "الشؤون الاجتماعية",
+    "الثقافة",
+    "الإعلام",
+    "التعليم"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-01-27",
+   "end": "2027-01-29",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.adu.ac.ae/conferences-competitions/multidisciplinary-perspectives-on-reimagining-society/",
+   "url": "https://www.adu.ac.ae/conferences-competitions/multidisciplinary-perspectives-on-reimagining-society/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00301"
+  },
+  {
+   "title": "ورشة علوم الحاسوب والاقتصاد",
+   "organizer": "جامعة محمد بن زايد للذكاء الاصطناعي",
+   "emirate": "أبوظبي",
+   "domain": "الاقتصاد",
+   "domains": [
+    "الاقتصاد",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "ورشة",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://mbzuai.ac.ae/news-events/events/computer-science-economics-workshop-0",
+   "url": "https://mbzuai.ac.ae/news-events/events/computer-science-economics-workshop-0",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00302"
+  },
+  {
+   "title": "مؤتمر التعليم من أجل الأثر 2027",
+   "organizer": "AC-TLC",
+   "emirate": "أبوظبي",
+   "domain": "التعليم",
+   "domains": [
+    "التعليم",
+    "الموارد البشرية والتوطين والعمل والعمال"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://ac-tlc.org/conference/",
+   "url": "https://ac-tlc.org/conference/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00303"
+  },
+  {
+   "title": "المؤتمر الدولي للاقتصاد الإسلامي في الإمارات",
+   "organizer": "جامعة القاسمية",
+   "etype": "محلية",
+   "emirate": "الشارقة",
+   "domain": "الشؤون التشريعية والطعون",
+   "domains": [
+    "الشؤون التشريعية والطعون",
+    "المالية",
+    "الشؤون الإسلامية والأوقاف"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-02-03",
+   "end": "2027-02-04",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.wam.ae/en/article/c1rhixa-aqu-host-international-conference-uaes-islamic",
+   "url": "https://www.wam.ae/en/article/c1rhixa-aqu-host-international-conference-uaes-islamic",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00304"
+  },
+  {
+   "title": "قمة الذكاء الاصطناعي ومراكز البيانات والطاقة",
+   "organizer": "قمة البنية التحتية الرقمية في الإمارات",
+   "emirate": "أبوظبي",
+   "domain": "الصناعة والتقنية",
+   "domains": [
+    "الصناعة والتقنية",
+    "الطاقة"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://uaedigitalinfrastructuresummit.com/",
+   "url": "https://uaedigitalinfrastructuresummit.com/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00305"
+  },
+  {
+   "title": "المؤتمر الدولي للذكاء الاصطناعي والقانون والحوكمة الرقمية",
+   "organizer": "IASTEM",
+   "emirate": "أبوظبي",
+   "domain": "الشؤون التشريعية والطعون",
+   "domains": [
+    "الشؤون التشريعية والطعون",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "status": "قيد التحقق",
+   "verify": "غير مؤكد",
+   "orgUrl": "https://www.iastem.org/conferences/international-conference-on-ai-law-and-digital-governance-abu-dhabi-uae-26th-february-2027/",
+   "url": "https://www.iastem.org/conferences/international-conference-on-ai-law-and-digital-governance-abu-dhabi-uae-26th-february-2027/",
+   "checked": "2027-01-02",
+   "added": "2027-01-01",
+   "_id": "OPP-00306"
+  },
+  {
+   "title": "المؤتمر الدولي للاقتصاد الدائري والطاقة المتجددة",
+   "organizer": "IASTEM",
+   "emirate": "أبوظبي",
+   "domain": "الاقتصاد",
+   "domains": [
+    "الاقتصاد",
+    "الطاقة",
+    "البيئة والثروات الطبيعية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "status": "قيد التحقق",
+   "verify": "غير مؤكد",
+   "orgUrl": "https://www.iastem.org/conferences/international-conference-on-circular-economy-renewable-energy-and-sustainable-energy-management-abu-dhabi-uae-26th-february-2027/",
+   "url": "https://www.iastem.org/conferences/international-conference-on-circular-economy-renewable-energy-and-sustainable-energy-management-abu-dhabi-uae-26th-february-2027/",
+   "checked": "2027-01-02",
+   "added": "2027-01-01",
+   "_id": "OPP-00307"
+  },
+  {
+   "title": "المؤتمر العالمي للتنمية المستدامة والتغير المناخي",
+   "organizer": "IASTEM",
+   "emirate": "أبوظبي",
+   "domain": "البيئة والثروات الطبيعية",
+   "domains": [
+    "البيئة والثروات الطبيعية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "status": "قيد التحقق",
+   "verify": "غير مؤكد",
+   "orgUrl": "https://www.iastem.org/conferences/global-conference-on-sustainable-development-climate-change-and-environmental-engineering-abu-dhabi-uae-26th-february-2027/",
+   "url": "https://www.iastem.org/conferences/global-conference-on-sustainable-development-climate-change-and-environmental-engineering-abu-dhabi-uae-26th-february-2027/",
+   "checked": "2027-01-02",
+   "added": "2027-01-01",
+   "_id": "OPP-00308"
+  },
+  {
+   "title": "المنتدى العالمي للاقتصاد الدائري 2027",
+   "organizer": "جوائز الاقتصاد الدائري (Circularity Awards)",
+   "emirate": "دبي",
+   "domain": "الاقتصاد",
+   "domains": [
+    "الاقتصاد",
+    "البيئة والثروات الطبيعية"
+   ],
+   "path": "حضور",
+   "type": "منتدى",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://circularityawards.com/forum-2027.php",
+   "url": "https://circularityawards.com/forum-2027.php",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00309"
+  },
+  {
+   "title": "قمة Datacloud الشرق الأوسط 2027",
+   "organizer": "Datacloud",
+   "emirate": "دبي",
+   "domain": "الصناعة والتقنية",
+   "domains": [
+    "الصناعة والتقنية",
+    "البنية التحتية والنقل والمواصلات"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.datacloudmiddleeast.com/agenda",
+   "url": "https://www.datacloudmiddleeast.com/agenda",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00310"
+  },
+  {
+   "title": "المؤتمر الدولي الأول للعلوم الصحية",
+   "organizer": "جامعة أبوظبي",
+   "emirate": "أبوظبي",
+   "domain": "الصحة",
+   "domains": [
+    "الصحة",
+    "البيئة والثروات الطبيعية",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "مؤتمر",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.adu.ac.ae/conferences-competitions/international-conference-on-health-sciences/the-1st-international-conference-on-health-sciences",
+   "url": "https://www.adu.ac.ae/conferences-competitions/international-conference-on-health-sciences/the-1st-international-conference-on-health-sciences",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00311"
+  },
+  {
+   "title": "القمة العالمية للذكاء الاصطناعي – أبوظبي 2027",
+   "organizer": "Global AI Show",
+   "emirate": "أبوظبي",
+   "domain": "الصناعة والتقنية",
+   "domains": [
+    "الصناعة والتقنية",
+    "الشؤون التشريعية والطعون"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-03-23",
+   "end": "2027-03-24",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://www.globalaishow.com/abu-dhabi/agenda/",
+   "url": "https://www.globalaishow.com/abu-dhabi/agenda/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00312"
+  },
+  {
+   "title": "قمة MedTech World الشرق الأوسط 2027",
+   "organizer": "MedTech World",
+   "emirate": "دبي",
+   "domain": "الصحة",
+   "domains": [
+    "الصحة",
+    "الصناعة والتقنية"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-03-23",
+   "end": "2027-03-25",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://med-tech.world/summits/middle-east/agenda/",
+   "url": "https://med-tech.world/summits/middle-east/agenda/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00313"
+  },
+  {
+   "title": "قمة القيادات التقنية IDC – الشرق الأوسط 2027",
+   "organizer": "IDC",
+   "emirate": "دبي",
+   "domain": "الصناعة والتقنية",
+   "domains": [
+    "الصناعة والتقنية",
+    "الموارد البشرية والتوطين والعمل والعمال"
+   ],
+   "path": "حضور",
+   "type": "قمة",
+   "start": "2027-03-24",
+   "end": "2027-03-25",
+   "status": "مفتوح",
+   "verify": "مبدئي",
+   "orgUrl": "https://event.idc.com/event/cio-summit-middleeast/",
+   "url": "https://event.idc.com/event/cio-summit-middleeast/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00314"
+  },
+  {
+   "title": "منتدى القيادات النسائية في الشرق الأوسط وأفريقيا 2027",
+   "organizer": "Premier Women MEA",
+   "emirate": "أبوظبي",
+   "domain": "الشؤون الاجتماعية",
+   "domains": [
+    "الشؤون الاجتماعية",
+    "الموارد البشرية والتوطين والعمل والعمال"
+   ],
+   "path": "حضور",
+   "type": "منتدى",
+   "start": "2027-03-29",
+   "end": "2027-03-31",
+   "status": "قيد التحقق",
+   "verify": "غير مؤكد",
+   "orgUrl": "https://www.premierwomenmea.com/",
+   "url": "https://www.premierwomenmea.com/",
+   "checked": "2027-01-01",
+   "added": "2027-01-01",
+   "_id": "OPP-00315"
+  },
+  {
+   "title": "جلسات حوارية في برنامج مكتبة محمد بن راشد لشهر يناير 2027 («سبع إمارات.. وطن واحد» و«العمود الصحفي في الإمارات»)",
+   "organizer": "مكتبة محمد بن راشد",
+   "etype": "محلية",
+   "emirate": "دبي",
+   "domain": "الثقافة",
+   "domains": [
+    "الثقافة",
+    "الإعلام"
+   ],
+   "path": "حضور",
+   "type": "جلسة حوارية",
+   "status": "لم يُعلن",
+   "verify": "مبدئي",
+   "url": "https://www.albayan.ae/culture-art/culture/1575441",
+   "window": "خلال يناير 2027 (لم تُعلن أيام الجلسات وأوقاتها)",
+   "checked": "2027-01-02",
+   "added": "2027-01-02",
+   "_id": "OPP-00316"
+  },
+  {
+   "title": "احتفاء جمعية الصحفيين الإماراتية بمئوية الصحافة الإماراتية",
+   "organizer": "جمعية الصحفيين الإماراتية",
+   "etype": "جمعية نفع عام",
+   "emirate": "دبي",
+   "domain": "الإعلام",
+   "domains": [
+    "الإعلام",
+    "الثقافة"
+   ],
+   "path": "حضور",
+   "type": "ملتقى",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "status": "قيد التحقق",
+   "verify": "مبدئي",
+   "url": "https://www.albayan.ae/news/uae/1574930",
+   "checked": "2027-01-02",
+   "added": "2027-01-02",
+   "_id": "OPP-00317"
   }
  ]
 }
